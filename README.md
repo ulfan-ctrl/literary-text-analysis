@@ -41,15 +41,10 @@ The main steps included:
 ## Summary of Results
 
 | Measure | The Gift of the Magi | The Story of an Hour |
-
-|---|---:|---:|
-
+| --- | --- | --- |
 | Total words | 2,071 | 1,016 |
-
 | Unique words | 754 | 455 |
-
 | Lexical diversity | 36.41% | 44.78% |
-
 | Average word length | 4.20 | 4.33 |
 
 Key Findings
