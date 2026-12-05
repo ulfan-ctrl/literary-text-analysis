@@ -1,4 +1,4 @@
-Exploring Vocabulary Patterns in English Literary Texts
+## Exploring Vocabulary Patterns in English Literary Texts
 
 Ulfan Mirzazada
 
