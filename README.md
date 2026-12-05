@@ -3,7 +3,9 @@ Exploring Vocabulary Patterns in English Literary Texts
 Ulfan Mirzazada
 
 University of Basel
+
 Applied Programming Projects
+
 Autumn 2026
 
 Project Overview
